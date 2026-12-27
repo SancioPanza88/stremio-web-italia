@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import CoreContext from './CoreContext';
 import createTransport from './createTransport';
 import Error from './Error';
+import { installDefaultAddons } from './installDefaultAddons';
 
 const transport = createTransport();
 
@@ -68,6 +69,9 @@ const Core = (props: Props) => {
 
         transport
             .init(props.appInfo)
+            .then(() => installDefaultAddons(transport).catch(() => {
+                console.warn('Guest addon setup unavailable');
+            }))
             .then(() => {
                 window.core = transport;
                 window.onCoreEvent = onCoreEvent;

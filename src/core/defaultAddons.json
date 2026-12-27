@@ -1,0 +1,2525 @@
+[
+  {
+    "transportUrl": "https://torrentio.strem.fun/providers=rarbg,1337x,thepiratebay,torrentgalaxy,ilcorsaronero%7Clanguage=italian%7Cqualityfilter=480p,scr,cam%7Climit=4/manifest.json",
+    "manifest": {
+      "id": "com.stremio.torrentio.addon",
+      "version": "0.0.15",
+      "name": "Torrentio",
+      "description": "Provides torrent streams from scraped torrent providers. Currently supports YTS(-), EZTV(-), RARBG(+), 1337x(+), EXT(-), ThePirateBay(+), KickassTorrents(-), TorrentGalaxy(+), UIndex(-), Knaben(-), MagnetDL(-), HorribleSubs(-), NyaaSi(-), AnimeTosho(-), TokyoTosho(-), AniDex(-), nekoBT(-), Rutor(-), Rutracker(-), Comando(-), BluDV(-), MicoLeaoDublado(-), Torrent9(-), ilCorSaRoNeRo(+), MejorTorrent(-), Wolfmax4k(-), Cinecalidad(-), BestTorrents(-). To configure providers, RealDebrid/Premiumize/AllDebrid/DebridLink/EasyDebrid/Offcloud/TorBox/Put.io/HighWay support and other settings visit https://torrentio.strem.fun",
+      "catalogs": [],
+      "resources": [
+        {
+          "name": "stream",
+          "types": [
+            "movie",
+            "series",
+            "anime"
+          ],
+          "idPrefixes": [
+            "tt",
+            "kitsu"
+          ]
+        }
+      ],
+      "types": [
+        "movie",
+        "series",
+        "anime",
+        "other"
+      ],
+      "background": "https://torrentio.strem.fun/images/background_v1.jpg",
+      "logo": "https://torrentio.strem.fun/images/logo_v1.png",
+      "behaviorHints": {
+        "configurable": true,
+        "configurationRequired": false
+      }
+    }
+  },
+  {
+    "transportUrl": "https://torrentioita.stremio-italia.eu/oResults=false/aHR0cHM6Ly90b3JyZW50aW8uc3RyZW0uZnVuL3Byb3ZpZGVycz15dHMsZXp0dixyYXJiZywxMzM3eCx0aGVwaXJhdGViYXksa2lja2Fzc3RvcnJlbnRzLHRvcnJlbnRnYWxheHksbWFnbmV0ZGwsaG9ycmlibGVzdWJzLG55YWFzaSx0b2t5b3Rvc2hvLGFuaWRleCxydXRvcixydXRyYWNrZXIsY29tYW5kbyxibHVkdix0b3JyZW50OSxpbGNvcnNhcm9uZXJvLG1lam9ydG9ycmVudCx3b2xmbWF4NGssY2luZWNhbGlkYWQsYmVzdHRvcnJlbnRzfGxhbmd1YWdlPWl0YWxpYW4=/manifest.json",
+    "manifest": {
+      "id": "com.stremio.torrentio.addon",
+      "version": "0.0.15",
+      "name": "Torrentio 🇮🇹",
+      "description": "Provides torrent streams from scraped torrent providers. Currently supports YTS(+), EZTV(+), RARBG(+), 1337x(+), EXT(-), ThePirateBay(+), KickassTorrents(+), TorrentGalaxy(+), UIndex(-), Knaben(-), MagnetDL(+), HorribleSubs(+), NyaaSi(+), AnimeTosho(-), TokyoTosho(+), AniDex(+), nekoBT(-), Rutor(+), Rutracker(+), Comando(+), BluDV(+), MicoLeaoDublado(-), Torrent9(+), ilCorSaRoNeRo(+), MejorTorrent(+), Wolfmax4k(+), Cinecalidad(+), BestTorrents(+). To configure providers, RealDebrid/Premiumize/AllDebrid/DebridLink/EasyDebrid/Offcloud/TorBox/Put.io/HighWay support and other settings visit https://torrentio.strem.fun",
+      "catalogs": [],
+      "resources": [
+        {
+          "name": "stream",
+          "types": [
+            "movie",
+            "series",
+            "anime"
+          ],
+          "idPrefixes": [
+            "tt",
+            "kitsu"
+          ]
+        }
+      ],
+      "types": [
+        "movie",
+        "series",
+        "anime",
+        "other"
+      ],
+      "background": "https://torrentio.strem.fun/images/background_v1.jpg",
+      "logo": "https://torrentio.strem.fun/images/logo_v1.png",
+      "behaviorHints": {
+        "configurable": true,
+        "configurationRequired": false
+      }
+    }
+  },
+  {
+    "transportUrl": "https://mediafusion.elfhosted.com/manifest.json",
+    "manifest": {
+      "behaviorHints": {
+        "configurable": true,
+        "configurationRequired": false
+      },
+      "catalogs": [],
+      "description": "MediaFusion — universal torrent & debrid streaming addon for Stremio",
+      "id": "stremio.addons.mediafusion|elfhosted",
+      "logo": "https://raw.githubusercontent.com/mhdzumair/MediaFusion/main/resources/images/mediafusion_logo.png",
+      "name": "MediaFusion | ElfHosted",
+      "resources": [
+        "catalog",
+        {
+          "idPrefixes": [
+            "tt",
+            "tmdb:",
+            "tvdb:",
+            "mal:",
+            "mf",
+            "dl"
+          ],
+          "name": "stream",
+          "types": [
+            "movie",
+            "series",
+            "tv",
+            "events"
+          ]
+        },
+        {
+          "idPrefixes": [
+            "mf",
+            "dl"
+          ],
+          "name": "meta",
+          "types": [
+            "movie",
+            "series",
+            "tv",
+            "events"
+          ]
+        }
+      ],
+      "types": [
+        "movie",
+        "series",
+        "tv",
+        "events"
+      ],
+      "version": "6.3.0"
+    }
+  },
+  {
+    "transportUrl": "https://streamvix.stremio-italia.eu/manifest.json",
+    "manifest": {
+      "id": "org.prisonmike.streamvix",
+      "version": "12.4.23",
+      "name": "StreamViX 📺",
+      "description": "StreamViX addon con StreamingCommunity, Guardaserie, Altadefinizione, AnimeUnity, AnimeSaturn, AnimeWorld, Eurostreaming, TV ed Eventi Live",
+      "background": "https://raw.githubusercontent.com/qwertyuiop8899/StreamViX/refs/heads/main/public/backround.png",
+      "types": [
+        "movie",
+        "series",
+        "tv",
+        "anime"
+      ],
+      "idPrefixes": [
+        "tt",
+        "kitsu",
+        "tv",
+        "mal",
+        "tmdb",
+        "dvr"
+      ],
+      "catalogs": [
+        {
+          "id": "streamvix_tv",
+          "type": "tv",
+          "name": "StreamViX TV",
+          "extra": [
+            {
+              "name": "genre",
+              "isRequired": true,
+              "options": [
+                "RAI",
+                "Mediaset",
+                "Sky",
+                "Sport",
+                "Cinema",
+                "Documentari",
+                "Discovery",
+                "News",
+                "Generali",
+                "Bambini",
+                "Pluto"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "streamvix_live",
+          "type": "tv",
+          "name": "StreamViX Live",
+          "extra": [
+            {
+              "name": "genre",
+              "isRequired": true,
+              "options": [
+                "Z-Eventi",
+                "AK-Eventi",
+                "X-Eventi",
+                "THISNOT",
+                "SportzX",
+                "Sports99",
+                "Freeshot",
+                "pa.cc"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "streamvix_eventi",
+          "type": "tv",
+          "name": "StreamViX Eventi",
+          "extra": [
+            {
+              "name": "genre",
+              "isRequired": true,
+              "options": [
+                "Serie A",
+                "Serie B",
+                "Serie C",
+                "Coppe",
+                "Soccer",
+                "Premier League",
+                "Liga",
+                "Bundesliga",
+                "Ligue 1",
+                "Tennis",
+                "F1",
+                "MotoGp",
+                "Basket",
+                "Volleyball",
+                "Ice Hockey",
+                "Wrestling",
+                "Boxing",
+                "Darts",
+                "Baseball",
+                "NFL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "streamvix_tv_search",
+          "type": "tv",
+          "name": "🔎 Cerca TV",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        },
+        {
+          "id": "streamvix_live_search",
+          "type": "tv",
+          "name": "🔎 Cerca Live",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        },
+        {
+          "id": "streamvix_eventi_search",
+          "type": "tv",
+          "name": "🔎 Cerca Eventi",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "stream",
+        "catalog",
+        {
+          "name": "meta",
+          "types": [
+            "tv"
+          ]
+        }
+      ],
+      "behaviorHints": {
+        "configurable": true
+      },
+      "logo": "https://i.imgur.com/sPamibn.png"
+    }
+  },
+  {
+    "transportUrl": "https://opensubtitles-v3.strem.io/manifest.json",
+    "manifest": {
+      "id": "org.stremio.opensubtitlesv3",
+      "version": "1.0.0",
+      "name": "OpenSubtitles v3",
+      "description": "OpenSubtitles v3 Addon for Stremio",
+      "catalogs": [],
+      "resources": [
+        "subtitles"
+      ],
+      "types": [
+        "movie",
+        "series"
+      ],
+      "idPrefixes": [
+        "tt"
+      ],
+      "logo": "https://www.strem.io/images/addons/opensubtitles-logo.png"
+    }
+  },
+  {
+    "transportUrl": "https://icv.stremio-italia.eu/manifest.json",
+    "manifest": {
+      "id": "community.ilcorsaroviola.ita",
+      "version": "10.0.0",
+      "name": "IlCorsaroViola",
+      "description": "Streaming da UIndex, CorsaroNero DB local, Knaben e Jackettio con o senza Real-Debrid, Torbox e Alldebrid.",
+      "logo": "https://i.imgur.com/kZK4KKS.png",
+      "resources": [
+        "stream"
+      ],
+      "types": [
+        "movie",
+        "series",
+        "anime"
+      ],
+      "idPrefixes": [
+        "tt",
+        "kitsu"
+      ],
+      "catalogs": [],
+      "behaviorHints": {
+        "adult": false,
+        "p2p": true,
+        "configurable": true,
+        "configurationRequired": false
+      }
+    }
+  },
+  {
+    "transportUrl": "https://toastflix.stremio-italia.eu/manifest.json",
+    "manifest": {
+      "id": "toastflix.addon.it",
+      "version": "3.0.1",
+      "name": "🥪ToastFlix🥪",
+      "description": "Streaming in Italiano (No Proxy)",
+      "logo": "https://toastflix.stremio-italia.eu/toast-stream-logo.png",
+      "types": [
+        "movie",
+        "series"
+      ],
+      "catalogs": [],
+      "resources": [
+        "stream"
+      ],
+      "idPrefixes": [
+        "tt",
+        "kitsu",
+        "tmdb"
+      ],
+      "behaviorHints": {
+        "configurable": true
+      }
+    }
+  },
+  {
+    "transportUrl": "https://topx.stremio-italia.eu/manifest.json",
+    "manifest": {
+      "id": "com.topx.default",
+      "version": "12.1.0",
+      "name": "TOP X",
+      "description": "Classifiche Top X con cover numerate HD per Nuvio & Stremio",
+      "logo": "https://topx.stremio-italia.eu/icons/topx-badge.png",
+      "types": [
+        "movie",
+        "series"
+      ],
+      "resources": [
+        "catalog",
+        "meta"
+      ],
+      "idPrefixes": [
+        "tt",
+        "tmdb"
+      ],
+      "catalogs": [
+        {
+          "id": "tx.it.topx.movie",
+          "type": "movie",
+          "name": "Top X Italia",
+          "extra": [
+            {
+              "name": "skip",
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "tx.it.topx.series",
+          "type": "series",
+          "name": "Top X Italia",
+          "extra": [
+            {
+              "name": "skip",
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "tx.it.amazon-prime.movie",
+          "type": "movie",
+          "name": "Amazon Prime Video Top 10",
+          "extra": [
+            {
+              "name": "skip",
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "tx.it.amazon-prime.series",
+          "type": "series",
+          "name": "Amazon Prime Video Top 10",
+          "extra": [
+            {
+              "name": "skip",
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "tx.it.apple-tv.movie",
+          "type": "movie",
+          "name": "Apple TV+ Top 10",
+          "extra": [
+            {
+              "name": "skip",
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "tx.it.apple-tv.series",
+          "type": "series",
+          "name": "Apple TV+ Top 10",
+          "extra": [
+            {
+              "name": "skip",
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "tx.it.crunchyroll.movie",
+          "type": "movie",
+          "name": "Crunchyroll Top 10",
+          "extra": [
+            {
+              "name": "skip",
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "tx.it.crunchyroll.series",
+          "type": "series",
+          "name": "Crunchyroll Top 10",
+          "extra": [
+            {
+              "name": "skip",
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "tx.it.discovery-plus.movie",
+          "type": "movie",
+          "name": "Discovery+ Top 10",
+          "extra": [
+            {
+              "name": "skip",
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "tx.it.discovery-plus.series",
+          "type": "series",
+          "name": "Discovery+ Top 10",
+          "extra": [
+            {
+              "name": "skip",
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "tx.it.disney.movie",
+          "type": "movie",
+          "name": "Disney+ Top 10",
+          "extra": [
+            {
+              "name": "skip",
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "tx.it.disney.series",
+          "type": "series",
+          "name": "Disney+ Top 10",
+          "extra": [
+            {
+              "name": "skip",
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "tx.it.hbo-max.movie",
+          "type": "movie",
+          "name": "HBO Max Top 10",
+          "extra": [
+            {
+              "name": "skip",
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "tx.it.hbo-max.series",
+          "type": "series",
+          "name": "HBO Max Top 10",
+          "extra": [
+            {
+              "name": "skip",
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "tx.it.netflix.movie",
+          "type": "movie",
+          "name": "Netflix Top 10",
+          "extra": [
+            {
+              "name": "skip",
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "tx.it.netflix.series",
+          "type": "series",
+          "name": "Netflix Top 10",
+          "extra": [
+            {
+              "name": "skip",
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "tx.it.now.movie",
+          "type": "movie",
+          "name": "NOW / Sky Top 10",
+          "extra": [
+            {
+              "name": "skip",
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "tx.it.now.series",
+          "type": "series",
+          "name": "NOW / Sky Top 10",
+          "extra": [
+            {
+              "name": "skip",
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "tx.it.paramount-plus.movie",
+          "type": "movie",
+          "name": "Paramount+ Top 10",
+          "extra": [
+            {
+              "name": "skip",
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "tx.it.paramount-plus.series",
+          "type": "series",
+          "name": "Paramount+ Top 10",
+          "extra": [
+            {
+              "name": "skip",
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "tx.it.raiplay.movie",
+          "type": "movie",
+          "name": "RaiPlay Top 10",
+          "extra": [
+            {
+              "name": "skip",
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "tx.it.raiplay.series",
+          "type": "series",
+          "name": "RaiPlay Top 10",
+          "extra": [
+            {
+              "name": "skip",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "behaviorHints": {
+        "configurable": true,
+        "configurationRequired": false
+      }
+    }
+  },
+  {
+    "transportUrl": "https://tvvoo.stremio-italia.eu/manifest.json",
+    "manifest": {
+      "id": "org.stremio.vavoo.clean",
+      "version": "5.1.0",
+      "name": "TvVoo",
+      "description": "Stremio addon that lists VAVOO TV channels and resolves clean HLS using the viewer's IP.",
+      "background": "https://raw.githubusercontent.com/qwertyuiop8899/StreamViX/refs/heads/main/public/backround.png",
+      "logo": "https://i.imgur.com/miRBJ2B.png",
+      "types": [
+        "tv"
+      ],
+      "idPrefixes": [
+        "vavoo",
+        "vavoo_"
+      ],
+      "catalogs": [
+        {
+          "id": "vavoo_tv_it",
+          "type": "tv",
+          "name": "Vavoo TV • Italia",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            },
+            {
+              "name": "skip",
+              "isRequired": false
+            },
+            {
+              "name": "date",
+              "isRequired": false
+            },
+            {
+              "name": "genre",
+              "options": [
+                "Tutti",
+                "Altro",
+                "Bambini",
+                "Documentari",
+                "Film - Serie TV",
+                "Mediaset",
+                "Musica",
+                "News",
+                "Rai",
+                "Sport"
+              ],
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "vavoo_tv_uk",
+          "type": "tv",
+          "name": "Vavoo TV • United Kingdom",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            },
+            {
+              "name": "skip",
+              "isRequired": false
+            },
+            {
+              "name": "genre",
+              "options": [
+                "Tutti",
+                "Documentary",
+                "Kids",
+                "Movies",
+                "Music",
+                "News",
+                "Sport"
+              ],
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "vavoo_tv_fr",
+          "type": "tv",
+          "name": "Vavoo TV • France",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            },
+            {
+              "name": "skip",
+              "isRequired": false
+            },
+            {
+              "name": "genre",
+              "options": [
+                "Tutti",
+                "Documentary",
+                "Entertainment",
+                "General",
+                "Kids",
+                "Lifestyle",
+                "Movies",
+                "Music",
+                "News",
+                "Sport",
+                "VOD"
+              ],
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "vavoo_tv_de",
+          "type": "tv",
+          "name": "Vavoo TV • Germany",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            },
+            {
+              "name": "skip",
+              "isRequired": false
+            },
+            {
+              "name": "genre",
+              "options": [
+                "Tutti",
+                "Documentary",
+                "Kids",
+                "Movies",
+                "Music",
+                "News",
+                "Sport"
+              ],
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "vavoo_tv_pt",
+          "type": "tv",
+          "name": "Vavoo TV • Portugal",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            },
+            {
+              "name": "skip",
+              "isRequired": false
+            },
+            {
+              "name": "genre",
+              "options": [
+                "Tutti",
+                "Documentary",
+                "Kids",
+                "Movies",
+                "Music",
+                "News",
+                "Sport"
+              ],
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "vavoo_tv_es",
+          "type": "tv",
+          "name": "Vavoo TV • Spain",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            },
+            {
+              "name": "skip",
+              "isRequired": false
+            },
+            {
+              "name": "genre",
+              "options": [
+                "Tutti",
+                "Documentary",
+                "Kids",
+                "Movies",
+                "News",
+                "Sport",
+                "sport"
+              ],
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "vavoo_tv_al",
+          "type": "tv",
+          "name": "Vavoo TV • Albania",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            },
+            {
+              "name": "skip",
+              "isRequired": false
+            },
+            {
+              "name": "genre",
+              "options": [
+                "Tutti",
+                "Documentary",
+                "Kids",
+                "Movies",
+                "Music",
+                "News",
+                "Sport"
+              ],
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "vavoo_tv_tr",
+          "type": "tv",
+          "name": "Vavoo TV • Turkey",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            },
+            {
+              "name": "skip",
+              "isRequired": false
+            },
+            {
+              "name": "genre",
+              "options": [
+                "Tutti",
+                "Documentary",
+                "Kids",
+                "Movies",
+                "News",
+                "Sport"
+              ],
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "vavoo_tv_nl",
+          "type": "tv",
+          "name": "Vavoo TV • Nederland",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            },
+            {
+              "name": "skip",
+              "isRequired": false
+            },
+            {
+              "name": "genre",
+              "options": [
+                "Tutti",
+                "Documentary",
+                "Kids",
+                "Movies",
+                "Music",
+                "News",
+                "Sport"
+              ],
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "vavoo_tv_ar",
+          "type": "tv",
+          "name": "Vavoo TV • Arabia",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            },
+            {
+              "name": "skip",
+              "isRequired": false
+            },
+            {
+              "name": "genre",
+              "options": [
+                "Tutti",
+                "Documentary",
+                "Kids",
+                "Movies",
+                "Music",
+                "News",
+                "Sport"
+              ],
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "vavoo_tv_bk",
+          "type": "tv",
+          "name": "Vavoo TV • Balkans",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            },
+            {
+              "name": "skip",
+              "isRequired": false
+            },
+            {
+              "name": "genre",
+              "options": [
+                "Tutti",
+                "Documentary",
+                "Kids",
+                "Movies",
+                "Music",
+                "Sport"
+              ],
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "vavoo_tv_ru",
+          "type": "tv",
+          "name": "Vavoo TV • Russia",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            },
+            {
+              "name": "skip",
+              "isRequired": false
+            },
+            {
+              "name": "genre",
+              "options": [
+                "Tutti",
+                "Documentary",
+                "Kids",
+                "Movies",
+                "Music",
+                "News",
+                "Sport"
+              ],
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "vavoo_tv_ro",
+          "type": "tv",
+          "name": "Vavoo TV • Romania",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            },
+            {
+              "name": "skip",
+              "isRequired": false
+            },
+            {
+              "name": "genre",
+              "options": [
+                "Tutti",
+                "Documentary",
+                "Kids",
+                "Movies",
+                "Music",
+                "News",
+                "Sport"
+              ],
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "vavoo_tv_pl",
+          "type": "tv",
+          "name": "Vavoo TV • Poland",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            },
+            {
+              "name": "skip",
+              "isRequired": false
+            },
+            {
+              "name": "genre",
+              "options": [
+                "Tutti",
+                "Documentary",
+                "Kids",
+                "Movies",
+                "Music",
+                "News",
+                "Sport"
+              ],
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "vavoo_tv_bg",
+          "type": "tv",
+          "name": "Vavoo TV • Bulgaria",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            },
+            {
+              "name": "skip",
+              "isRequired": false
+            },
+            {
+              "name": "genre",
+              "options": [
+                "Tutti",
+                "Documentary",
+                "Kids",
+                "Movies",
+                "Music",
+                "News",
+                "Sport"
+              ],
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "id": "vavoo_search_it",
+          "type": "tv",
+          "name": "🔎 Italia",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        },
+        {
+          "id": "vavoo_search_uk",
+          "type": "tv",
+          "name": "🔎 United Kingdom",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        },
+        {
+          "id": "vavoo_search_fr",
+          "type": "tv",
+          "name": "🔎 France",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        },
+        {
+          "id": "vavoo_search_de",
+          "type": "tv",
+          "name": "🔎 Germany",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        },
+        {
+          "id": "vavoo_search_pt",
+          "type": "tv",
+          "name": "🔎 Portugal",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        },
+        {
+          "id": "vavoo_search_es",
+          "type": "tv",
+          "name": "🔎 Spain",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        },
+        {
+          "id": "vavoo_search_al",
+          "type": "tv",
+          "name": "🔎 Albania",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        },
+        {
+          "id": "vavoo_search_tr",
+          "type": "tv",
+          "name": "🔎 Turkey",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        },
+        {
+          "id": "vavoo_search_nl",
+          "type": "tv",
+          "name": "🔎 Nederland",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        },
+        {
+          "id": "vavoo_search_ar",
+          "type": "tv",
+          "name": "🔎 Arabia",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        },
+        {
+          "id": "vavoo_search_bk",
+          "type": "tv",
+          "name": "🔎 Balkans",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        },
+        {
+          "id": "vavoo_search_ru",
+          "type": "tv",
+          "name": "🔎 Russia",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        },
+        {
+          "id": "vavoo_search_ro",
+          "type": "tv",
+          "name": "🔎 Romania",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        },
+        {
+          "id": "vavoo_search_pl",
+          "type": "tv",
+          "name": "🔎 Poland",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        },
+        {
+          "id": "vavoo_search_bg",
+          "type": "tv",
+          "name": "🔎 Bulgaria",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "behaviorHints": {
+        "configurable": true,
+        "configurationRequired": false,
+        "epgProvider": true
+      }
+    }
+  },
+  {
+    "transportUrl": "https://aiometadatafortheweak.nhyira.dev/manifest.json",
+    "manifest": {
+      "id": "com.aio.metadata",
+      "version": "4.3.2",
+      "name": "AIO Metadata",
+      "description": "A metadata addon for power users. AIOMetadata uses TMDB, TVDB, TVMaze, MyAnimeList, IMDB and Fanart.tv to provide accurate data for movies, series, and anime. You choose the source.",
+      "logo": "https://aiometadata.fortheweak.cloud/logo.png",
+      "types": [
+        "movie",
+        "series"
+      ],
+      "catalogs": [],
+      "resources": [],
+      "idPrefixes": [],
+      "behaviorHints": {
+        "configurable": true,
+        "configurationRequired": false
+      }
+    }
+  },
+  {
+    "transportUrl": "https://anime-kitsu.strem.fun/manifest.json",
+    "manifest": {
+      "id": "community.anime.kitsu",
+      "version": "0.0.10",
+      "name": "Anime Kitsu",
+      "description": "Unofficial Kitsu.io anime catalog addon",
+      "logo": "https://i.imgur.com/7N6XGoO.png",
+      "background": "https://i.imgur.com/ym4n96o.png",
+      "resources": [
+        "catalog",
+        "meta",
+        "subtitles"
+      ],
+      "types": [
+        "anime",
+        "movie",
+        "series"
+      ],
+      "catalogs": [
+        {
+          "id": "kitsu-anime-trending",
+          "name": "Kitsu Trending",
+          "type": "anime"
+        },
+        {
+          "id": "kitsu-anime-airing",
+          "name": "Kitsu Top Airing",
+          "type": "anime",
+          "extra": [
+            {
+              "name": "genre",
+              "options": [
+                "Action",
+                "Adventure",
+                "Comedy",
+                "Drama",
+                "Sci-Fi",
+                "Space",
+                "Mystery",
+                "Magic",
+                "Supernatural",
+                "Police",
+                "Fantasy",
+                "Sports",
+                "Romance",
+                "Cars",
+                "Slice of Life",
+                "Racing",
+                "Horror",
+                "Psychological",
+                "Thriller",
+                "Martial Arts",
+                "Super Power",
+                "School",
+                "Ecchi",
+                "Vampire",
+                "Historical",
+                "Military",
+                "Dementia",
+                "Mecha",
+                "Demons",
+                "Samurai",
+                "Harem",
+                "Music",
+                "Parody",
+                "Shoujo Ai",
+                "Game",
+                "Shounen Ai",
+                "Kids",
+                "Hentai",
+                "Yuri",
+                "Yaoi",
+                "Anime Influenced",
+                "Gender Bender",
+                "Doujinshi",
+                "Mahou Shoujo",
+                "Mahou Shounen",
+                "Gore",
+                "Law",
+                "Cooking",
+                "Mature",
+                "Medical",
+                "Political",
+                "Tokusatsu",
+                "Youth",
+                "Workplace",
+                "Crime",
+                "Zombies",
+                "Documentary",
+                "Family",
+                "Food",
+                "Friendship",
+                "Tragedy"
+              ]
+            },
+            {
+              "name": "skip"
+            }
+          ],
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy",
+            "Drama",
+            "Sci-Fi",
+            "Space",
+            "Mystery",
+            "Magic",
+            "Supernatural",
+            "Police",
+            "Fantasy",
+            "Sports",
+            "Romance",
+            "Cars",
+            "Slice of Life",
+            "Racing",
+            "Horror",
+            "Psychological",
+            "Thriller",
+            "Martial Arts",
+            "Super Power",
+            "School",
+            "Ecchi",
+            "Vampire",
+            "Historical",
+            "Military",
+            "Dementia",
+            "Mecha",
+            "Demons",
+            "Samurai",
+            "Harem",
+            "Music",
+            "Parody",
+            "Shoujo Ai",
+            "Game",
+            "Shounen Ai",
+            "Kids",
+            "Hentai",
+            "Yuri",
+            "Yaoi",
+            "Anime Influenced",
+            "Gender Bender",
+            "Doujinshi",
+            "Mahou Shoujo",
+            "Mahou Shounen",
+            "Gore",
+            "Law",
+            "Cooking",
+            "Mature",
+            "Medical",
+            "Political",
+            "Tokusatsu",
+            "Youth",
+            "Workplace",
+            "Crime",
+            "Zombies",
+            "Documentary",
+            "Family",
+            "Food",
+            "Friendship",
+            "Tragedy"
+          ]
+        },
+        {
+          "id": "kitsu-anime-popular",
+          "name": "Kitsu Most Popular",
+          "type": "anime",
+          "extra": [
+            {
+              "name": "genre",
+              "options": [
+                "Action",
+                "Adventure",
+                "Comedy",
+                "Drama",
+                "Sci-Fi",
+                "Space",
+                "Mystery",
+                "Magic",
+                "Supernatural",
+                "Police",
+                "Fantasy",
+                "Sports",
+                "Romance",
+                "Cars",
+                "Slice of Life",
+                "Racing",
+                "Horror",
+                "Psychological",
+                "Thriller",
+                "Martial Arts",
+                "Super Power",
+                "School",
+                "Ecchi",
+                "Vampire",
+                "Historical",
+                "Military",
+                "Dementia",
+                "Mecha",
+                "Demons",
+                "Samurai",
+                "Harem",
+                "Music",
+                "Parody",
+                "Shoujo Ai",
+                "Game",
+                "Shounen Ai",
+                "Kids",
+                "Hentai",
+                "Yuri",
+                "Yaoi",
+                "Anime Influenced",
+                "Gender Bender",
+                "Doujinshi",
+                "Mahou Shoujo",
+                "Mahou Shounen",
+                "Gore",
+                "Law",
+                "Cooking",
+                "Mature",
+                "Medical",
+                "Political",
+                "Tokusatsu",
+                "Youth",
+                "Workplace",
+                "Crime",
+                "Zombies",
+                "Documentary",
+                "Family",
+                "Food",
+                "Friendship",
+                "Tragedy"
+              ]
+            },
+            {
+              "name": "skip"
+            }
+          ],
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy",
+            "Drama",
+            "Sci-Fi",
+            "Space",
+            "Mystery",
+            "Magic",
+            "Supernatural",
+            "Police",
+            "Fantasy",
+            "Sports",
+            "Romance",
+            "Cars",
+            "Slice of Life",
+            "Racing",
+            "Horror",
+            "Psychological",
+            "Thriller",
+            "Martial Arts",
+            "Super Power",
+            "School",
+            "Ecchi",
+            "Vampire",
+            "Historical",
+            "Military",
+            "Dementia",
+            "Mecha",
+            "Demons",
+            "Samurai",
+            "Harem",
+            "Music",
+            "Parody",
+            "Shoujo Ai",
+            "Game",
+            "Shounen Ai",
+            "Kids",
+            "Hentai",
+            "Yuri",
+            "Yaoi",
+            "Anime Influenced",
+            "Gender Bender",
+            "Doujinshi",
+            "Mahou Shoujo",
+            "Mahou Shounen",
+            "Gore",
+            "Law",
+            "Cooking",
+            "Mature",
+            "Medical",
+            "Political",
+            "Tokusatsu",
+            "Youth",
+            "Workplace",
+            "Crime",
+            "Zombies",
+            "Documentary",
+            "Family",
+            "Food",
+            "Friendship",
+            "Tragedy"
+          ]
+        },
+        {
+          "id": "kitsu-anime-rating",
+          "name": "Kitsu Highest Rated",
+          "type": "anime",
+          "extra": [
+            {
+              "name": "genre",
+              "options": [
+                "Action",
+                "Adventure",
+                "Comedy",
+                "Drama",
+                "Sci-Fi",
+                "Space",
+                "Mystery",
+                "Magic",
+                "Supernatural",
+                "Police",
+                "Fantasy",
+                "Sports",
+                "Romance",
+                "Cars",
+                "Slice of Life",
+                "Racing",
+                "Horror",
+                "Psychological",
+                "Thriller",
+                "Martial Arts",
+                "Super Power",
+                "School",
+                "Ecchi",
+                "Vampire",
+                "Historical",
+                "Military",
+                "Dementia",
+                "Mecha",
+                "Demons",
+                "Samurai",
+                "Harem",
+                "Music",
+                "Parody",
+                "Shoujo Ai",
+                "Game",
+                "Shounen Ai",
+                "Kids",
+                "Hentai",
+                "Yuri",
+                "Yaoi",
+                "Anime Influenced",
+                "Gender Bender",
+                "Doujinshi",
+                "Mahou Shoujo",
+                "Mahou Shounen",
+                "Gore",
+                "Law",
+                "Cooking",
+                "Mature",
+                "Medical",
+                "Political",
+                "Tokusatsu",
+                "Youth",
+                "Workplace",
+                "Crime",
+                "Zombies",
+                "Documentary",
+                "Family",
+                "Food",
+                "Friendship",
+                "Tragedy"
+              ]
+            },
+            {
+              "name": "skip"
+            }
+          ],
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy",
+            "Drama",
+            "Sci-Fi",
+            "Space",
+            "Mystery",
+            "Magic",
+            "Supernatural",
+            "Police",
+            "Fantasy",
+            "Sports",
+            "Romance",
+            "Cars",
+            "Slice of Life",
+            "Racing",
+            "Horror",
+            "Psychological",
+            "Thriller",
+            "Martial Arts",
+            "Super Power",
+            "School",
+            "Ecchi",
+            "Vampire",
+            "Historical",
+            "Military",
+            "Dementia",
+            "Mecha",
+            "Demons",
+            "Samurai",
+            "Harem",
+            "Music",
+            "Parody",
+            "Shoujo Ai",
+            "Game",
+            "Shounen Ai",
+            "Kids",
+            "Hentai",
+            "Yuri",
+            "Yaoi",
+            "Anime Influenced",
+            "Gender Bender",
+            "Doujinshi",
+            "Mahou Shoujo",
+            "Mahou Shounen",
+            "Gore",
+            "Law",
+            "Cooking",
+            "Mature",
+            "Medical",
+            "Political",
+            "Tokusatsu",
+            "Youth",
+            "Workplace",
+            "Crime",
+            "Zombies",
+            "Documentary",
+            "Family",
+            "Food",
+            "Friendship",
+            "Tragedy"
+          ]
+        },
+        {
+          "id": "kitsu-anime-list",
+          "name": "Kitsu",
+          "type": "anime",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            },
+            {
+              "name": "lastVideosIds",
+              "isRequired": false,
+              "optionsLimit": 20
+            },
+            {
+              "name": "skip"
+            }
+          ]
+        },
+        {
+          "id": "kitsu-anime-last-videos",
+          "name": "Last videos",
+          "type": "series",
+          "extra": [
+            {
+              "name": "lastVideosIds",
+              "isRequired": true,
+              "optionsLimit": 20
+            }
+          ]
+        }
+      ],
+      "idPrefixes": [
+        "kitsu",
+        "mal",
+        "anilist",
+        "anidb"
+      ]
+    }
+  },
+  {
+    "transportUrl": "https://toast-translator.elfhosted.com/aHR0cHM6Ly92My1jaW5lbWV0YS5zdHJlbS5pbw==/rpdb=false,tr=false,tsp=false,language=it-IT,tmdb_key=/manifest.json",
+    "manifest": {
+      "id": "com.linvo.cinemeta",
+      "version": "3.0.14",
+      "description": "The official addon for movie and series catalogs | Translated by Toast Translator. v0.1.9",
+      "name": "Cinemeta 🇮🇹",
+      "resources": [
+        "catalog",
+        "meta",
+        "addon_catalog"
+      ],
+      "types": [
+        "movie",
+        "series"
+      ],
+      "idPrefixes": [
+        "tt"
+      ],
+      "addonCatalogs": [
+        {
+          "type": "all",
+          "id": "official",
+          "name": "Official"
+        },
+        {
+          "type": "movie",
+          "id": "official",
+          "name": "Official"
+        },
+        {
+          "type": "series",
+          "id": "official",
+          "name": "Official"
+        },
+        {
+          "type": "channel",
+          "id": "official",
+          "name": "Official"
+        },
+        {
+          "type": "all",
+          "id": "community",
+          "name": "Community"
+        },
+        {
+          "type": "movie",
+          "id": "community",
+          "name": "Community"
+        },
+        {
+          "type": "series",
+          "id": "community",
+          "name": "Community"
+        },
+        {
+          "type": "channel",
+          "id": "community",
+          "name": "Community"
+        },
+        {
+          "type": "tv",
+          "id": "community",
+          "name": "Community"
+        },
+        {
+          "type": "Podcasts",
+          "id": "community",
+          "name": "Community"
+        },
+        {
+          "type": "other",
+          "id": "community",
+          "name": "Community"
+        }
+      ],
+      "catalogs": [
+        {
+          "type": "movie",
+          "id": "top",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Animation",
+            "Biography",
+            "Comedy",
+            "Crime",
+            "Documentary",
+            "Drama",
+            "Family",
+            "Fantasy",
+            "History",
+            "Horror",
+            "Mystery",
+            "Romance",
+            "Sci-Fi",
+            "Sport",
+            "Thriller",
+            "War",
+            "Western"
+          ],
+          "extra": [
+            {
+              "name": "genre",
+              "options": [
+                "Action",
+                "Adventure",
+                "Animation",
+                "Biography",
+                "Comedy",
+                "Crime",
+                "Documentary",
+                "Drama",
+                "Family",
+                "Fantasy",
+                "History",
+                "Horror",
+                "Mystery",
+                "Romance",
+                "Sci-Fi",
+                "Sport",
+                "Thriller",
+                "War",
+                "Western"
+              ]
+            },
+            {
+              "name": "search"
+            },
+            {
+              "name": "skip"
+            }
+          ],
+          "extraSupported": [
+            "search",
+            "genre",
+            "skip"
+          ],
+          "name": "Popular"
+        },
+        {
+          "type": "series",
+          "id": "top",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Animation",
+            "Biography",
+            "Comedy",
+            "Crime",
+            "Documentary",
+            "Drama",
+            "Family",
+            "Fantasy",
+            "History",
+            "Horror",
+            "Mystery",
+            "Romance",
+            "Sci-Fi",
+            "Sport",
+            "Thriller",
+            "War",
+            "Western",
+            "Reality-TV",
+            "Talk-Show",
+            "Game-Show"
+          ],
+          "extra": [
+            {
+              "name": "genre",
+              "options": [
+                "Action",
+                "Adventure",
+                "Animation",
+                "Biography",
+                "Comedy",
+                "Crime",
+                "Documentary",
+                "Drama",
+                "Family",
+                "Fantasy",
+                "History",
+                "Horror",
+                "Mystery",
+                "Romance",
+                "Sci-Fi",
+                "Sport",
+                "Thriller",
+                "War",
+                "Western",
+                "Reality-TV",
+                "Talk-Show",
+                "Game-Show"
+              ]
+            },
+            {
+              "name": "search"
+            },
+            {
+              "name": "skip"
+            }
+          ],
+          "extraSupported": [
+            "search",
+            "genre",
+            "skip"
+          ],
+          "name": "Popular"
+        },
+        {
+          "type": "movie",
+          "id": "year",
+          "genres": [
+            "2026",
+            "2025",
+            "2024",
+            "2023",
+            "2022",
+            "2021",
+            "2020",
+            "2019",
+            "2018",
+            "2017",
+            "2016",
+            "2015",
+            "2014",
+            "2013",
+            "2012",
+            "2011",
+            "2010",
+            "2009",
+            "2008",
+            "2007",
+            "2006",
+            "2005",
+            "2004",
+            "2003",
+            "2002",
+            "2001",
+            "2000",
+            "1999",
+            "1998",
+            "1997",
+            "1996",
+            "1995",
+            "1994",
+            "1993",
+            "1992",
+            "1991",
+            "1990",
+            "1989",
+            "1988",
+            "1987",
+            "1986",
+            "1985",
+            "1984",
+            "1983",
+            "1982",
+            "1981",
+            "1980",
+            "1979",
+            "1978",
+            "1977",
+            "1976",
+            "1975",
+            "1974",
+            "1973",
+            "1972",
+            "1971",
+            "1970",
+            "1969",
+            "1968",
+            "1967",
+            "1966",
+            "1965",
+            "1964",
+            "1963",
+            "1962",
+            "1961",
+            "1960",
+            "1959",
+            "1958",
+            "1957",
+            "1956",
+            "1955",
+            "1954",
+            "1953",
+            "1952",
+            "1951",
+            "1950",
+            "1949",
+            "1948",
+            "1947",
+            "1946",
+            "1945",
+            "1944",
+            "1943",
+            "1942",
+            "1941",
+            "1940",
+            "1939",
+            "1938",
+            "1937",
+            "1936",
+            "1935",
+            "1934",
+            "1933",
+            "1932",
+            "1931",
+            "1930",
+            "1929",
+            "1928",
+            "1927",
+            "1926",
+            "1925",
+            "1924",
+            "1923",
+            "1922",
+            "1921",
+            "1920"
+          ],
+          "extra": [
+            {
+              "name": "genre",
+              "options": [
+                "2026",
+                "2025",
+                "2024",
+                "2023",
+                "2022",
+                "2021",
+                "2020",
+                "2019",
+                "2018",
+                "2017",
+                "2016",
+                "2015",
+                "2014",
+                "2013",
+                "2012",
+                "2011",
+                "2010",
+                "2009",
+                "2008",
+                "2007",
+                "2006",
+                "2005",
+                "2004",
+                "2003",
+                "2002",
+                "2001",
+                "2000",
+                "1999",
+                "1998",
+                "1997",
+                "1996",
+                "1995",
+                "1994",
+                "1993",
+                "1992",
+                "1991",
+                "1990",
+                "1989",
+                "1988",
+                "1987",
+                "1986",
+                "1985",
+                "1984",
+                "1983",
+                "1982",
+                "1981",
+                "1980",
+                "1979",
+                "1978",
+                "1977",
+                "1976",
+                "1975",
+                "1974",
+                "1973",
+                "1972",
+                "1971",
+                "1970",
+                "1969",
+                "1968",
+                "1967",
+                "1966",
+                "1965",
+                "1964",
+                "1963",
+                "1962",
+                "1961",
+                "1960",
+                "1959",
+                "1958",
+                "1957",
+                "1956",
+                "1955",
+                "1954",
+                "1953",
+                "1952",
+                "1951",
+                "1950",
+                "1949",
+                "1948",
+                "1947",
+                "1946",
+                "1945",
+                "1944",
+                "1943",
+                "1942",
+                "1941",
+                "1940",
+                "1939",
+                "1938",
+                "1937",
+                "1936",
+                "1935",
+                "1934",
+                "1933",
+                "1932",
+                "1931",
+                "1930",
+                "1929",
+                "1928",
+                "1927",
+                "1926",
+                "1925",
+                "1924",
+                "1923",
+                "1922",
+                "1921",
+                "1920"
+              ],
+              "isRequired": true
+            },
+            {
+              "name": "skip"
+            }
+          ],
+          "extraSupported": [
+            "genre",
+            "skip"
+          ],
+          "extraRequired": [
+            "genre"
+          ],
+          "name": "New"
+        },
+        {
+          "type": "series",
+          "id": "year",
+          "genres": [
+            "2026",
+            "2025",
+            "2024",
+            "2023",
+            "2022",
+            "2021",
+            "2020",
+            "2019",
+            "2018",
+            "2017",
+            "2016",
+            "2015",
+            "2014",
+            "2013",
+            "2012",
+            "2011",
+            "2010",
+            "2009",
+            "2008",
+            "2007",
+            "2006",
+            "2005",
+            "2004",
+            "2003",
+            "2002",
+            "2001",
+            "2000",
+            "1999",
+            "1998",
+            "1997",
+            "1996",
+            "1995",
+            "1994",
+            "1993",
+            "1992",
+            "1991",
+            "1990",
+            "1989",
+            "1988",
+            "1987",
+            "1986",
+            "1985",
+            "1984",
+            "1983",
+            "1982",
+            "1981",
+            "1980",
+            "1979",
+            "1978",
+            "1977",
+            "1976",
+            "1975",
+            "1974",
+            "1973",
+            "1972",
+            "1971",
+            "1970",
+            "1969",
+            "1968",
+            "1967",
+            "1966",
+            "1965",
+            "1964",
+            "1963",
+            "1962",
+            "1961",
+            "1960"
+          ],
+          "extra": [
+            {
+              "name": "genre",
+              "options": [
+                "2026",
+                "2025",
+                "2024",
+                "2023",
+                "2022",
+                "2021",
+                "2020",
+                "2019",
+                "2018",
+                "2017",
+                "2016",
+                "2015",
+                "2014",
+                "2013",
+                "2012",
+                "2011",
+                "2010",
+                "2009",
+                "2008",
+                "2007",
+                "2006",
+                "2005",
+                "2004",
+                "2003",
+                "2002",
+                "2001",
+                "2000",
+                "1999",
+                "1998",
+                "1997",
+                "1996",
+                "1995",
+                "1994",
+                "1993",
+                "1992",
+                "1991",
+                "1990",
+                "1989",
+                "1988",
+                "1987",
+                "1986",
+                "1985",
+                "1984",
+                "1983",
+                "1982",
+                "1981",
+                "1980",
+                "1979",
+                "1978",
+                "1977",
+                "1976",
+                "1975",
+                "1974",
+                "1973",
+                "1972",
+                "1971",
+                "1970",
+                "1969",
+                "1968",
+                "1967",
+                "1966",
+                "1965",
+                "1964",
+                "1963",
+                "1962",
+                "1961",
+                "1960"
+              ],
+              "isRequired": true
+            },
+            {
+              "name": "skip"
+            }
+          ],
+          "extraSupported": [
+            "genre",
+            "skip"
+          ],
+          "extraRequired": [
+            "genre"
+          ],
+          "name": "New"
+        },
+        {
+          "type": "movie",
+          "id": "imdbRating",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Animation",
+            "Biography",
+            "Comedy",
+            "Crime",
+            "Documentary",
+            "Drama",
+            "Family",
+            "Fantasy",
+            "History",
+            "Horror",
+            "Mystery",
+            "Romance",
+            "Sci-Fi",
+            "Sport",
+            "Thriller",
+            "War",
+            "Western"
+          ],
+          "extra": [
+            {
+              "name": "genre",
+              "options": [
+                "Action",
+                "Adventure",
+                "Animation",
+                "Biography",
+                "Comedy",
+                "Crime",
+                "Documentary",
+                "Drama",
+                "Family",
+                "Fantasy",
+                "History",
+                "Horror",
+                "Mystery",
+                "Romance",
+                "Sci-Fi",
+                "Sport",
+                "Thriller",
+                "War",
+                "Western"
+              ]
+            },
+            {
+              "name": "skip"
+            }
+          ],
+          "extraSupported": [
+            "genre",
+            "skip"
+          ],
+          "name": "Featured"
+        },
+        {
+          "type": "series",
+          "id": "imdbRating",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Animation",
+            "Biography",
+            "Comedy",
+            "Crime",
+            "Documentary",
+            "Drama",
+            "Family",
+            "Fantasy",
+            "History",
+            "Horror",
+            "Mystery",
+            "Romance",
+            "Sci-Fi",
+            "Sport",
+            "Thriller",
+            "War",
+            "Western",
+            "Reality-TV",
+            "Talk-Show",
+            "Game-Show"
+          ],
+          "extra": [
+            {
+              "name": "genre",
+              "options": [
+                "Action",
+                "Adventure",
+                "Animation",
+                "Biography",
+                "Comedy",
+                "Crime",
+                "Documentary",
+                "Drama",
+                "Family",
+                "Fantasy",
+                "History",
+                "Horror",
+                "Mystery",
+                "Romance",
+                "Sci-Fi",
+                "Sport",
+                "Thriller",
+                "War",
+                "Western",
+                "Reality-TV",
+                "Talk-Show",
+                "Game-Show"
+              ]
+            },
+            {
+              "name": "skip"
+            }
+          ],
+          "extraSupported": [
+            "genre",
+            "skip"
+          ],
+          "name": "Featured"
+        },
+        {
+          "type": "series",
+          "id": "last-videos",
+          "extra": [
+            {
+              "name": "lastVideosIds",
+              "isRequired": true,
+              "optionsLimit": 100
+            }
+          ],
+          "extraSupported": [
+            "lastVideosIds"
+          ],
+          "extraRequired": [
+            "lastVideosIds"
+          ],
+          "name": "Last videos"
+        },
+        {
+          "type": "series",
+          "id": "calendar-videos",
+          "extra": [
+            {
+              "name": "calendarVideosIds",
+              "isRequired": true,
+              "optionsLimit": 100
+            }
+          ],
+          "extraSupported": [
+            "calendarVideosIds"
+          ],
+          "extraRequired": [
+            "calendarVideosIds"
+          ],
+          "name": "Calendar videos"
+        }
+      ],
+      "behaviorHints": {
+        "newEpisodeNotifications": true
+      }
+    }
+  }
+]
