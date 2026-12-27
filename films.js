@@ -1,0 +1,46 @@
+// Film e fotogrammi © Blender Foundation / Blender Studio. Vedi CREDITS.md.
+const titles = [
+  ['Agent', 'Agent 327', 2017, 232, 'Azione', 'Francesco Siddi e Hjalti Hjálmarsson',
+    'Una missione sotto copertura porta l’agente 327 in un barbiere di Amsterdam. Tra rasoi e vecchi nemici, anche un semplice taglio può essere letale.',
+    'agent-327-operation-barbershop/Agent 327 Operation Barbershop.mp4', 'Operation Barbershop'],
+  ['Spring', 'Spring', 2019, 464, 'Fantasia', 'Andy Goralczyk',
+    'Una giovane pastora e il suo cane risalgono una valle ancora avvolta nell’inverno per risvegliare gli spiriti della primavera.',
+    'springopenmovie/springopenmovie.mp4'],
+  ['Llamigos', 'Caminandes 3', 2016, 150, 'Commedia', 'Pablo Vázquez',
+    'Per conquistare l’ultima bacca della stagione, un lama e un piccolo pinguino si lanciano in una corsa tra i ghiacci della Patagonia.',
+    'CaminandesLlamigos/Caminandes_ Llamigos-1080p.mp4', 'Llamigos'],
+  ['Charge', 'Charge', 2022, 263, 'Fantascienza', 'Francesco Siddi',
+    'In una città rimasta senza energia, un uomo entra in una fabbrica sorvegliata da un robot. Cerca la batteria che potrebbe cambiare tutto.',
+    'charge-blender-open-movie-1608p/Charge - Blender Open Movie 1608p.mp4'],
+  ['Sprite', 'Sprite Fright', 2021, 630, 'Commedia', 'Matthew Luhn e Hjalti Hjálmarsson',
+    'Un gruppo di ragazzi in campeggio incontra creature del bosco dall’aspetto adorabile. Il loro benvenuto dura poco.',
+    'sprite-fright/Sprite Fright - Open Movie by Blender Studio-804p.mp4'],
+  ['Sintel', 'Sintel', 2010, 888, 'Fantasia', 'Colin Levy',
+    'Una ragazza attraversa terre lontane sulle tracce di Scales, il piccolo drago che ha salvato e poi perduto.',
+    'Sintel/sintel-2048-stereo.mp4'],
+  ['Wing', 'Wing It!', 2023, 238, 'Commedia', 'Rik Schutte',
+    'Un inventore prepara il suo prossimo volo spaziale. Il cane di casa ha altri programmi per la sua ultima invenzione.',
+    'wing_it/wing_it.mp4'],
+  ['Steel', 'Tears of Steel', 2012, 734, 'Fantascienza', 'Ian Hubert',
+    'In una Amsterdam assediata dai robot, scienziati e soldati ricreano un ricordo nel tentativo di salvare il futuro.',
+    'Tears-of-Steel/tears_of_steel_720p.mp4'],
+  ['Bunny', 'Big Buck Bunny', 2008, 596, 'Commedia', 'Sacha Goedegebure',
+    'Tre roditori mettono alla prova la pazienza di un coniglio gigante. La sua vendetta sarà una lezione di ingegno.',
+    'BigBuckBunny_328/BigBuckBunny_512kb.mp4'],
+  ['Cosmos', 'Cosmos Laundromat', 2015, 731, 'Fantasia', 'Mathieu Auvray',
+    'Su un’isola battuta dal vento, un incontro misterioso offre alla pecora Franck la possibilità di vivere mille vite diverse.',
+    'cosmos-laundromat/Cosmos Laundromat.mp4', 'First Cycle'],
+  ['Coffee', 'Coffee Run', 2020, 185, 'Animazione', 'Hjalti Hjálmarsson',
+    'Tra un sorso di caffè e una corsa in città, una giovane donna ripercorre i ricordi di una relazione finita.',
+    'coffee-run/Coffee Run.mp4'],
+  ['Dream', 'Elephants Dream', 2006, 654, 'Fantascienza', 'Bassam Kurdali',
+    'Due viaggiatori esplorano una macchina sconfinata. Ognuno vede qualcosa di diverso nei suoi meccanismi.',
+    'ElephantsDream/ed_hd.mp4']
+];
+
+export const films = titles.map(([id, title, year, seconds, genre, director, story, path, subtitle]) => ({
+  id, title, year, seconds, genre, director, story, subtitle,
+  image: './art/' + id + '.webp',
+  url: 'https://archive.org/download/' + encodeURI(path),
+  archive: 'https://archive.org/details/' + path.split('/')[0]
+}));
