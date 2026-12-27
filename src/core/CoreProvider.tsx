@@ -67,9 +67,14 @@ const Core = (props: Props) => {
             }
         };
 
+        let firstVisit = false;
+        try {
+            firstVisit = localStorage.getItem('profile') === null;
+        } catch { /* The browser may block storage. */ }
+
         transport
             .init(props.appInfo)
-            .then(() => installDefaultAddons(transport).catch(() => {
+            .then(() => installDefaultAddons(transport, firstVisit).catch(() => {
                 console.warn('Guest addon setup unavailable');
             }))
             .then(() => {

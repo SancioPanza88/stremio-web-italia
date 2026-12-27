@@ -6,22 +6,32 @@ import receivesWatchActivity from '../components/AddonDetailsModal/receivesWatch
 const easyStreams = 'https://easystreams.realbestia.com/manifest.json';
 const storageKey = 'stremio-web-italia.guest-defaults';
 
-type Preset = { transportUrl: string, manifest: AddonManifest };
+type Preset = {
+    transportUrl: string,
+    manifest: Pick<AddonManifest, 'id' | 'name' | 'version' | 'resources' | 'behaviorHints' | 'types'>,
+};
 
 const getProfile = async (core: CoreTransport) => ((await core.getState('ctx')) as Ctx).profile;
 const isGuest = (profile: Profile) => profile.auth === null && !profile.addonsLocked;
 
-export async function installDefaultAddons(core: CoreTransport) {
+export async function installDefaultAddons(core: CoreTransport, firstVisit: boolean) {
     // Core init is complete but the UI is still gated, so the profile cannot change mid-install.
     const profile = await getProfile(core);
     if (!isGuest(profile)) return;
+
+    if (firstVisit) {
+        await core.dispatch({
+            action: 'Ctx',
+            args: { action: 'UpdateSettings', args: { ...profile.settings, interfaceLanguage: 'it-IT' } },
+        }).catch(() => console.warn('Could not set the initial guest language'));
+    }
 
     const history: unknown = JSON.parse(localStorage.getItem(storageKey) || '[]');
     const seen = new Set<string>(Array.isArray(history) ? history : []);
     const installed = new Set(profile.addons.map((addon) => addon.transportUrl));
     const remember = (url: string) => {
         seen.add(url);
-        localStorage.setItem(storageKey, JSON.stringify([...seen]));
+        localStorage.setItem(storageKey, JSON.stringify(Array.from(seen)));
     };
 
     const install = async ({ transportUrl, manifest }: Preset) => {
