@@ -1,5 +1,7 @@
 # Stremio Web Italia
 
+[Guarda nel browser](https://sanciopanza88.github.io/stremio-web-italia/) · [Apri Stremio Web](https://sanciopanza88.github.io/stremio-web-italia/stremio/) · [Gestisci addon](https://sanciopanza88.github.io/stremio-web-italia/stremio/#/addons)
+
 Versione indipendente di [Stremio Web 6.3.2](https://github.com/Stremio/stremio-web/tree/6396c4ca9a843a27a15459abc8bcca665d8f59b8) con interfaccia iniziale in italiano e addon preinstallati per gli ospiti. Vedi anche il [README originale](README.upstream.md), la [licenza GPL-2.0](LICENSE.md) e i [crediti dei film](CREDITS.md).
 
 ## Guarda nel browser
@@ -31,7 +33,7 @@ I servizi esterni possono ricevere l'indirizzo IP, i termini delle ricerche e gl
 
 ## GitHub Pages
 
-In **Settings → Pages → Deploy from a branch** seleziona il ramo `main` e la cartella `/docs`, poi salva. La cartella contiene la home e la versione compilata di Stremio sotto `stremio/`. Per provare il sito in locale esegui `python3 -m http.server 3000 --bind 127.0.0.1 --directory docs` e apri [localhost](http://127.0.0.1:3000/).
+Il sito viene pubblicato dalla radice di `gh-pages`, che contiene una copia della cartella `docs` del ramo `main`. La cartella contiene la home e la versione compilata di Stremio sotto `stremio/`. Per provare il sito in locale esegui `python3 -m http.server 3000 --bind 127.0.0.1 --directory docs` e apri [localhost](http://127.0.0.1:3000/).
 
 Per ricompilare da un clone Git usa Node.js 24 e pnpm 11. Il percorso del pacchetto compilato dipende dal commit corrente, quindi registra prima le modifiche a `src`.
 
@@ -43,4 +45,11 @@ pnpm run build
 node scripts/stage-site.mjs
 ```
 
-Il comando finale aggiorna `docs/stremio` e il link condiviso in `docs/torrentio.js`. Registra le modifiche a `docs` per pubblicare la versione aggiornata.
+Il comando finale aggiorna `docs/stremio` e il link condiviso in `docs/torrentio.js`. Dopo aver registrato e inviato le modifiche a `main`, pubblica il contenuto di `docs` dal commit verificato con i seguenti comandi. Il push conserva la cronologia del ramo di pubblicazione.
+
+```sh
+git fetch origin main gh-pages
+test "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" &&
+site=$(git commit-tree HEAD:docs -p origin/gh-pages -m "Publish $(git rev-parse --short HEAD)") &&
+git push origin "$site:refs/heads/gh-pages"
+```
